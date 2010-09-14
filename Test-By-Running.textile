@@ -1,0 +1,10 @@
+Another advantage to having tests and code together is that you can
+test a file just by running it (assuming the code is written to be
+fairly independent). No need to have fancy rake tasks or test suites.
+Just execute the file you are currently coding and the results are
+returned to you.
+
+Of course you can still run a test suite of your entire project if you
+want but sometimes it is nice to be able to pass around a file that
+contains the documentation, the code and the test all together and you
+can just run it to verify it is working.
