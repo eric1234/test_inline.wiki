@@ -1,0 +1,60 @@
+You may be wondering why the API for defining a test block uses camel case (Kernel#Test and Kernel#ForTest) instead of the normal underscore syntax. I was inspired by the syntax of ActiveSupport::Test case which is:
+
+<pre>
+<code>
+  test 'some feature' do
+    ..assertions...
+  end
+</code>
+</pre>
+
+My original implementation had that. Until I came across problems because there is already a Kernel#test method (does various file tests). I thought about using a different word such as "verify" or "validate" but I figured:
+
+1. I would likely class with a classes own method if the word is common.
+2. Using a different word was only obscuring purpose of the block and the whole point is the make testing easier.
+
+So my next thought was to use a word that would not clash but still make sense. I tried:
+
+<pre>
+<code>
+  inline_test do
+    ..assertions...
+  end
+</code>
+<pre>
+
+That seemed to verbose. I tried to shorten it to:
+
+<pre>
+<code>
+  itest do
+    ..assertions...
+  end
+</code>
+</pre>
+
+That seemed obscure (same problem as using an alternate word).
+
+Next I tried with underscores:
+
+<pre>
+<code>
+  _test_ do
+    ..assertions...
+  end
+</code>
+</pre>
+
+That was better but if felt to syntaxy. So finally I tried:
+
+<pre>
+<code>
+  Test do
+    ..assertions...
+  end
+</code>
+</pre>
+
+This seemed to go back to my original inspiration. It was clear, unlikely to conflict and almost pretty. Also I like the way it was bold making the test seperate out from the normal code. In fact I liked it so much I make the ForTest helper also camel case for the same reason.
+
+This is not totally out of left field either. Ruby itself has a Kernel#Array method an uppercase method name has some history. :)
