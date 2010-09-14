@@ -13,3 +13,4 @@ h2. The Bad
 
 * *More Verbose* - rdoc suffers from this same problem. It adds to the verbosity of your files making it sometimes hard to see what is going on.
 * *Runtime Dependency* - test_inline becomes a runtime dependency while normally test is only a development dependency. You could get around this by defining Test and ForTest kernel methods yourself as a no-op.
+* *Integration Testing* - This is not ideal for intergration testing since that tests across several methods/classes. But the good news is that this is not a take it or leave it situation. Use test_inline for unit testing and something like cucumber for integration testing.
