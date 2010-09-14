@@ -1,15 +1,6 @@
-The name of a test is often used just to know what code it is testing.
-For example under traditional Test::Unit I might call the test
-"test_multiply". But this name is entirely redundant when you start
-placing your tests next to the code being tested. It is obvious what is
-being testing. When a tests fails we are often just looking at the line
-number so naming the test doesn't really help there.
+The name of a test is often used just to know what code it is testing. For example under traditional Test::Unit I might call the test "test_multiply". But this name is entirely redundant when you start placing your tests next to the code being tested. It is obvious what is being testing. When a tests fails we are often just looking at the line number so naming the test doesn't really help there.
 
-This doesn't mean I am against naming test. For example you may have
-multiple test blocks that are testing a single method. You want them
-in multiple blocks because each has a specific purpose. So you may
-want to give them a name to let others know of that purpose. For
-example we might write:
+This doesn't mean I am against naming test. For example you may have multiple test blocks that are testing a single method. You want them in multiple blocks because each has a specific purpose. So you may want to give them a name to let others know of that purpose. For example we might write:
 
 <pre>
 <code>
@@ -28,8 +19,4 @@ example we might write:
 </code>
 </pre>
 
-Here we have separated our success testing and our failure testing into
-separate test blocks. But even here the name is just a label. In fact
-we may later have another set of tests that have a "success" and
-"failure" block. This is allowed (multiple test blocks can have the
-same label). 
+Here we have separated our success testing and our failure testing into separate test blocks. But even here the name is just a label. In fact we may later have another set of tests that have a "success" and "failure" block. This is allowed (multiple test blocks can have the same label). 
