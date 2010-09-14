@@ -1,13 +1,6 @@
-We are currently just wrapping Test::Unit. This has the advantage of
-building on something well used and standard in the Ruby world. It means
-that any traditional Test::Unit can be converted over to test_inline
-mostly by just copying and pasting. This does cause problems in the fact
-that Test::Unit has certain concepts that we don't use (like named test
-cases and named test methods). For test cases we just generate anonymous
-classes. For test methods we generate unique name (possibly based on the
-optional label).
+We are currently just wrapping Test::Unit. This has the advantage of building on something well used and standard in the Ruby world. It means
+that any traditional Test::Unit can be converted over to test_inline mostly by just copying and pasting. This does cause problems in the fact
+that Test::Unit has certain concepts that we don't use (like named test cases and named test methods). For test cases we just generate anonymous classes. For test methods we generate unique name (possibly based on the optional label).
 
-This of course opens up the question of would it be a good idea to allow
-wrapping of other test environments like RSpec, Cucumber, etc. Those
-questions are left to others as Test::Unit is good enough for most
-Ruby projects.
+This of course opens up the question of would it be a good idea to allow wrapping of other test environments like RSpec, Cucumber, etc. Those
+questions are left to others as Test::Unit is good enough for most Ruby projects.
