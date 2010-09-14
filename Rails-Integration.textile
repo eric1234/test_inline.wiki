@@ -38,3 +38,5 @@ you can just call the normal "get, post, etc" methods in your controller
 tests, you can access the Rails specific assertions (such as 
 assert_redirected_to). You can just place your tests right in with the
 controllers, helpers and models and it will do the right thing.
+
+NOTE: This is untested with Rails 3.
