@@ -1,0 +1,40 @@
+We also provide Rails integration. Simply include this gem in your Rails
+project and add the following lines to your Rakefile:
+
+<pre>
+<code>
+  require 'test_inline'
+  require 'test_inline/rails_tasks'
+</code>
+</pre>
+
+Now you will be able to run your unit tests with a simple:
+
+<pre>
+<code>
+  rake test:inline:units
+</code>
+</pre>
+
+You will be able to run your functional test with:
+
+<pre>
+<code>
+  rake test:inline:functionals
+</code>
+</pre>
+
+Or you can run both with just:
+
+<pre>
+<code>
+  rake test:inline
+</code>
+</pre>
+
+Finally note that our Rails integration will make the TestCase inherit
+from the right classes in the Rails framework. So for example
+you can just call the normal "get, post, etc" methods in your controller
+tests, you can access the Rails specific assertions (such as 
+assert_redirected_to). You can just place your tests right in with the
+controllers, helpers and models and it will do the right thing.
