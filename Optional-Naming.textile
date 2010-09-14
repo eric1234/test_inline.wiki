@@ -9,7 +9,7 @@ This doesn't mean I am against naming test. For example you may have
 multiple test blocks that are testing a single method. You want them
 in multiple blocks because each has a specific purpose. So you may
 want to give them a name to let others know of that purpose. For
-example we might write the above as:
+example we might write:
 
 <pre>
 <code>
