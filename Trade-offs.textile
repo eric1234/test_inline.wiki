@@ -1,0 +1,15 @@
+test_inline is new so who knows if this is a good idea. But I have gotten a little experience with it and thought I would jot some notes down to given other parties interested feedback. Anyone can feel free to add to this page their experiences.
+
+h2. The Good
+
+* *Encourages more testing* - When you have a method that is not followed by a Test block you feel like there is a whole in your code and you wish all your tests went back to hiding in some Test directory so you aren't reminded of what a slacker you are. So instead you just dig in and bang out the automated testing.
+* *Verify code coverage* - There are fancy tools to verify code coverage. But who needs that when you can just look at a file and see where Test blocks are missing.
+* *Testing Kept Up-to-date* - When you modify a method you really don't have an excuse to let the unit testing get out of date. It's right there staring you in the face. Just update it already.
+* *Additional Documentation* - Some people can't write good rdoc (raises hand). Having the method followed by a Test block provides some additional documentation. You can see how the method is allowed to be used, how it cannot be used and what the corner cases are. All without having to go anywhere but the method you are interested in.
+* *Less mental overhead* - You no longer have to figure out how to map between your source directories and your test directory. No more trying to keep the name in sync so people can find the tests for a specific block of code. No more trying to figure out what you need to setup to have a valid TestCase or what TestCase you should inherit from. Tests just have a natural place and once test_inline is setup for a project you just need to write Test blocks.
+* *Run Test Suite simpler* - I always get confused by the options in the Rake TestTask magic. With test_inline running the test suite for most projects will consist of having a task that is simply "Test::Inline.setup('lib'); require 'mylib'".
+
+h2. The Bad
+
+* *More Verbose* - rdoc suffers from this same problem. It adds to the verbosity of your files making it sometimes hard to see what is going on.
+* *Runtime Dependency* - test_inline becomes a runtime dependency while normally test is only a development dependency. You could get around this by defining Test and ForTest kernel methods yourself as a no-op.
