@@ -6,4 +6,4 @@ Lets go over a few of the key features of in-line testing.
 * [[Test By Running]]
 * [[Wrapping Test::Unit]]
 
-To understand what you are getting into see [[Trade-offs]]. In addition we have [[Rails Integration]]. Finally if you want to know why I use CamelCase see [[Test block API]].
+To understand what you are getting into see [[Trade-offs]]. In addition we have [[Rails Integration]]. If you want to know why I use CamelCase see [[Test block API]]. Also in case you are curious test_inline should not really affect the [[Performance]] of an app.
