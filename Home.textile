@@ -1,9 +1,6 @@
 h1. An Experiment
 
-First let me say up front that this library is an experiment. I don't
-even know if it is a good idea yet but if you are feeling adventurous
-I encourage you to take the red pill and see how deep this rabbit hole
-goes.
+First let me say up front that this library is an experiment. I don't even know if it is a good idea yet but if you are feeling adventurous I encourage you to take the red pill and see how deep this rabbit hole goes.
 
 Lets go over a few of the key features of in-line testing.
 
