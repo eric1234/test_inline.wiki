@@ -10,7 +10,7 @@ This doesn't mean I am against naming test. For example you may have multiple te
 
   Test 'success' do
     assert_equal 6, multiply(2, 3)
-    assert_equal 10, multiply(5, 10)
+    assert_equal 50, multiply(5, 10)
   end
 
   Test 'failure' do
