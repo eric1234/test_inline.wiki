@@ -8,4 +8,4 @@ Lets go over a few of the key features of in-line testing.
 * [[Test By Running]]
 * [[Wrapping Test::Unit]]
 
-To understand what you are getting into see [[Trade-offs]. In addition we offer [[Rails Integration]]
+To understand what you are getting into see [[Trade-offs]]. In addition we offer [[Rails Integration]]
