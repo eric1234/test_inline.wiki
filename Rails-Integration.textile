@@ -1,5 +1,4 @@
-We also provide Rails integration. Simply include this gem in your Rails
-project and add the following lines to your Rakefile:
+We also provide Rails integration. Simply include this gem in your Rails project and add the following lines to your Rakefile:
 
 <pre>
 <code>
@@ -32,11 +31,6 @@ Or you can run both with just:
 </code>
 </pre>
 
-Finally note that our Rails integration will make the TestCase inherit
-from the right classes in the Rails framework. So for example
-you can just call the normal "get, post, etc" methods in your controller
-tests, you can access the Rails specific assertions (such as 
-assert_redirected_to). You can just place your tests right in with the
-controllers, helpers and models and it will do the right thing.
+Finally note that our Rails integration will make the TestCase inherit from the right classes in the Rails framework. So for example you can just call the normal "get, post, etc" methods in your controller tests, you can access the Rails specific assertions (such as  assert_redirected_to). You can just place your tests right in with the controllers, helpers and models and it will do the right thing.
 
 NOTE: This is untested with Rails 3.
