@@ -1,13 +1,6 @@
-We also provide Rails integration. Simply include this gem in your Rails project and add the following lines to your Rakefile:
+We also provide Rails integration. Add the gem to your Gemfile and you are set.
 
-<pre>
-<code>
-  require 'test_inline'
-  require 'test_inline/rails_tasks'
-</code>
-</pre>
-
-Now you will be able to run your unit tests with a simple:
+You will be able to run your unit tests with a simple:
 
 <pre>
 <code>
@@ -33,4 +26,4 @@ Or you can run both with just:
 
 Finally note that our Rails integration will make the TestCase inherit from the right classes in the Rails framework. So you can use all the custom assert_* methods Rails adds. When you are in a controller you don't have to worry about setting up and tearing down controllers. All that is handled for you. Just put your Test block in your code and run the automated testing.
 
-NOTE: This is untested with Rails 3.
+We are currently only compatible with Rails 3 although our library can be loaded in a Rails 2.3.x app (in case the app is not using Test::Inline but one of the dependencies are). If you want to use Test::Inline on a Rails 2.3.x app then you need to install the gem version 0.0.7 or less (starting at 0.0.8 we dropped 2.3.x support and moved to only Rails 3).
