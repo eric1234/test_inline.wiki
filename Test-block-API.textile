@@ -10,7 +10,7 @@ You may be wondering why the API for defining a test block uses camel case (Kern
 
 My original implementation had that. Until I came across problems because there is already a Kernel#test method (does various file tests). I thought about using a different word such as "verify" or "validate" but I figured:
 
-1. I would likely class with a classes own method if the word is common.
+1. I would likely klash with a classes own method if the word is common.
 2. Using a different word was only obscuring purpose of the block and the whole point is the make testing easier.
 
 So my next thought was to use a word that would not clash but still make sense. I tried:
@@ -57,4 +57,4 @@ That was better but if felt to syntaxy. So finally I tried:
 
 This seemed to go back to my original inspiration. It was clear, unlikely to conflict and almost pretty. Also I like the way it was bold making the test seperate out from the normal code. In fact I liked it so much I make the ForTest helper also camel case for the same reason.
 
-This is not totally out of left field either. Ruby itself has a Kernel#Array method an uppercase method name has some history. :)
+This is not totally out of left field either. Ruby itself has a Kernel#Array method so an uppercase method name has some history. :)
