@@ -6,10 +6,11 @@ Some people have expressed concern about performance since the Test blocks are e
 
 <pre>
 <code>
-  module Kernel
-    def Test; end
-    def ForTest; end
-  end
+# Stubs in dev or prod mode
+module Kernel
+  def Test(*args); end
+  def ForTest(*args); end
+end unless respond_to? :Test
 </code>
 </pre>
 
