@@ -2,7 +2,7 @@ test_inline is new so who knows if this is a good idea. But I have gotten a litt
 
 h2. The Good
 
-* *Encourages more testing* - When you have a method that is not followed by a Test block you feel like there is a hole in your code and you wish all your tests went back to hiding in some Test directory so you aren't reminded of what a slacker you are. So instead you just dig in and bang out the automated testing.
+* *Encourages more testing* - When you have a method that is not followed by a Test block you feel like there is a hole in your code and you wish all your tests went back to hiding in some "test" directory so you aren't reminded of what a slacker you are. So instead you just dig in and bang out the automated testing.
 * *Verify code coverage* - There are fancy tools to verify code coverage. But who needs that when you can just look at a file and see where Test blocks are missing.
 * *Testing Kept Up-to-date* - When you modify a method you really don't have an excuse to let the unit testing get out of date. It's right there staring you in the face. Just update it already.
 * *Additional Documentation* - Some people can't write good rdoc (raises hand). Having the method followed by a Test block provides some additional documentation. You can see how the method is allowed to be used, how it cannot be used and what the corner cases are. All without having to go anywhere but the method you are interested in.
