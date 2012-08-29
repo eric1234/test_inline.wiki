@@ -1,4 +1,4 @@
-test_inline is new so who knows if this is a good idea. But I have gotten a little experience with it and thought I would jot some notes down to given other parties interested feedback. Anyone can feel free to add to this page their experiences.
+test_inline is new so who knows if this is a good idea. But I have gotten a little experience with it and thought I would jot some notes down to give other parties interested feedback. Anyone can feel free to add to this page their experiences.
 
 h2. The Good
 
