@@ -21,7 +21,7 @@ So my next thought was to use a word that would not clash but still make sense. 
     ..assertions...
   end
 </code>
-<pre>
+</pre>
 
 That seemed to verbose. I tried to shorten it to:
 
