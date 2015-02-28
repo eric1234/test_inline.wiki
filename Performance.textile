@@ -8,8 +8,8 @@ Some people have expressed concern about performance since the Test blocks are e
 <code>
 # Stubs in dev or prod mode
 module Kernel
-  def Test(*args); end
-  def ForTest(*args); end
+  def Test(*args, &blk); end
+  def ForTest(*args, &blk); end
 end unless respond_to? :Test
 </code>
 </pre>
